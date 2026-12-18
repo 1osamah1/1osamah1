@@ -28,6 +28,6 @@ I turn business problems into working AI-built tools, with tests and evidence be
 Claude · ChatGPT · Gemini · DeepSeek · Python · PostgreSQL · Excel · SPSS · Git
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/osamah-ali-1336552a7/)
+[Website](https://qantavor.com/) · [LinkedIn](https://www.linkedin.com/in/osamah-ali-1336552a7/)
 
 © QANTAVOR Ltd. All rights reserved. Not open source. Source code is private; demos available to employers on request.
